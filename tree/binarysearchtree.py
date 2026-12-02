@@ -48,12 +48,7 @@ class BST:
         temp=temp.right
         while temp.left is not None :
             temp=temp.left
-        return temp
-
-
-
-            
-        
+        return temp        
 
 def inorder(temp): #recursive
     if temp is None:
